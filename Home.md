@@ -1,3 +1,2 @@
 Welcome to the Askeland-Design wiki!
-
-![Untitled](https://user-images.githubusercontent.com/23273919/200643852-4949162c-f611-4f1b-b730-3753e779a70a.png)
+![Database Schema](https://user-images.githubusercontent.com/23273919/200646878-8ec8ecf1-685e-4252-b013-339787d3eea1.png)
